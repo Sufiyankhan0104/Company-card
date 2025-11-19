@@ -1,0 +1,80 @@
+.Full-Card{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background:white;
+    height: 45vh;
+    width: 17vw;
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+.header{
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.img{
+    height: 2.5rem;
+    width: 2.5rem;
+    border-radius: 50%;
+    border: 2px solid gray;
+    
+}
+.header button{
+    display: flex;
+    align-items: center;
+    background-color: blue;
+    color:white;
+    border: 1px solid gray;
+    padding: 4px 8px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.hero{
+font-size: 17px;
+}
+.hero span{
+    font-size:10px;
+    color: rgb(133, 131, 131);
+
+}
+.hero h2{
+    font-size: 20px;
+}
+
+.time{
+    display: flex;
+    gap: 8px;
+    margin: 10px;
+    padding: 10px;
+    
+}
+.time h5{
+    background-color: rgb(205, 204, 204);
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size:0.6rem;
+}
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    border-top: 2px solid black;
+    padding-top: 10px;
+}
+.footer button{
+    background: #000;
+    color: white;
+    padding: 2px 4px;
+    border-radius: 5px;
+    cursor: pointer;
+    gap: 1rem;
+    font-size: 10px;
+
+}
+.currency p{
+    font-size: 12px;
+
+}
